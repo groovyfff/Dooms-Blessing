@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Production / Builds
+dist/
+release/
+release/*.zip
+
+# QA and Testing
+qa/
+qa-results/
+test-results/
+playwright-report/
+coverage/
+
+# OS and Editor
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
